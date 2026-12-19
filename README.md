@@ -2,4 +2,4 @@
 git "___some more text" 
 branch_1 change
 new changes b1
-new changes b2
+changes in master
